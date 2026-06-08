@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>System of Parks</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background-color:#081308;
+color:white;
+
+background-image:
+url('hoja.jpg'),
+url('hoja.jpg');
+
+background-repeat:
+repeat-y,
+repeat-y;
+
+background-position:
+left top,
+right top;
+
+background-size:
+230px auto,
+230px auto;
+}
+
+.contenedor{
+width:75%;
+max-width:1200px;
+margin:auto;
+background:rgba(0,0,0,0.85);
+padding:40px;
+min-height:100vh;
+}
+
+.encabezado{
+text-align:center;
+margin-bottom:40px;
+}
+
+.titulo{
+font-size:90px;
+font-weight:bold;
+letter-spacing:4px;
+text-transform:uppercase;
+
+background:linear-gradient(
+#d6ffb7,
+#8de969,
+#4caf50,
+#1b5e20
+);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+text-shadow:
+0 0 10px rgba(0,255,0,.4),
+0 0 20px rgba(0,255,0,.3);
+}
+
+.lema{
+font-size:24px;
+color:#b8ffb8;
+margin-top:10px;
+}
+
+.logo{
+width:450px;
+max-width:100%;
+margin-top:30px;
+}
+
+.seccion{
+background:#163816;
+border:3px solid #4caf50;
+border-radius:20px;
+padding:35px;
+margin-bottom:40px;
+}
+
+.seccion h2{
+color:#aaffaa;
+margin-bottom:15px;
+margin-top:20px;
+}
+
+.seccion p{
+line-height:1.8;
+font-size:18px;
+}
+
+.seccion ul{
+margin-top:15px;
+margin-left:25px;
+}
+
+.seccion li{
+margin-bottom:12px;
+line-height:1.8;
+}
+
+.video{
+background:#163816;
+border:3px solid #4caf50;
+border-radius:20px;
+padding:35px;
+margin-bottom:40px;
+text-align:center;
+}
+
+.video h2{
+color:#aaffaa;
+margin-bottom:20px;
+}
+
+iframe{
+width:100%;
+height:550px;
+border:none;
+border-radius:15px;
+}
+
+.contacto{
+background:#163816;
+border:3px solid #4caf50;
+border-radius:20px;
+padding:30px;
+text-align:center;
+}
+
+.contacto h2{
+color:#aaffaa;
+margin-bottom:15px;
+}
+
+.contacto p{
+font-size:18px;
+line-height:1.8;
+}
+
+.contacto a{
+color:#8dff8d;
+text-decoration:none;
+font-weight:bold;
+}
+
+.contacto a:hover{
+text-decoration:underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<div class="encabezado">
+
+<h1 class="titulo">
+SYSTEM OF PARKS
+</h1>
+
+<p class="lema">
+Menos cemento y más espacio para jugar
+</p>
+
+<img src="logo.png" alt="System of Parks" class="logo">
+
+</div>
+
+<div class="seccion">
+
+<h2>MISIÓN</h2>
+
+<p>
+Contribuir al bienestar y la calidad de vida de los habitantes de la comuna de La Cisterna mediante la recuperación, creación y mantención de espacios recreativos y áreas verdes seguras, inclusivas y sustentables, promoviendo la actividad física, la convivencia comunitaria y el cuidado del medio ambiente.
+</p>
+
+<h2>VISIÓN</h2>
+
+<p>
+Ser un proyecto referente en la transformación de espacios públicos urbanos, convirtiendo a La Cisterna en una comuna más verde, segura y participativa, donde todas las personas tengan acceso a áreas de recreación que fomenten el desarrollo social, la vida saludable y la conciencia ambiental.
+</p>
+
+<h2>OBJETIVO GENERAL</h2>
+
+<p>
+Recuperar y transformar espacios públicos deteriorados o en desuso de la comuna de La Cisterna en parques y plazas modernas, accesibles y sustentables, fortaleciendo la integración comunitaria y mejorando la calidad de vida de sus habitantes.
+</p>
+
+<h2>OBJETIVOS ESPECÍFICOS</h2>
+
+<ul>
+<li>Identificar terrenos y espacios públicos aptos para su recuperación.</li>
+
+<li>Diseñar parques y plazas que respondan a las necesidades de la comunidad.</li>
+
+<li>Incrementar las áreas verdes mediante la plantación de árboles y especies nativas.</li>
+
+<li>Implementar infraestructura recreativa y deportiva para personas de todas las edades.</li>
+
+<li>Mejorar la seguridad de los espacios públicos mediante iluminación y mobiliario urbano adecuado.</li>
+
+<li>Promover la participación vecinal en el cuidado y mantención de los espacios recuperados.</li>
+</ul>
+
+</div>
+
+<div class="video">
+
+<h2>VIDEO DEL PROYECTO</h2>
+
+<iframe
+src="https://www.youtube.com/embed/VBJ6D0ERgqY"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<div class="contacto">
+
+<h2>CONTACTO</h2>
+
+<p>
+Nos pueden contactar a través de nuestro correo:
+</p>
+
+<p>
+📧 espaciosrecreativos80@gmail.com
+</p>
+
+<br>
+
+<p>
+O visitarnos en:
+</p>
+
+<p>
+🌿
+<a href="https://linkedin.com/in/recreaverde-tu-espacio-ab0190414" target="_blank">
+linkedin.com/in/recreaverde-tu-espacio-ab0190414
+</a>
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
